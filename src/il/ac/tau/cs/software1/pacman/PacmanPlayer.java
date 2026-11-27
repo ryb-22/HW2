@@ -42,10 +42,7 @@ public class PacmanPlayer extends PacmanGameObject {
 		
 		else if (other instanceof PacmanBonus) {
 			PacmanBonus bonus = (PacmanBonus) other;
-			
-			// TODO (Question 9): replace the two lines below.
-			// Instead of eating (destroying) the bonus, the player should stash it in the inventory,
-			// but only if it is not too heavy to carry. See the assignment for the exact rules.
+		
 			Collectible collectible = (Collectible) other;
 			if (inventoryComponent.getInventory().getTotalWeight()
 					+ collectible.getWeight() <= inventoryComponent.getMaxWeight()) {
